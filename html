@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Paytm Receipt</title>
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,700" rel="stylesheet" />
+  <style>
+    body {
+      background: #f2f2f2;
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .main-container {
+      max-width: 400px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 8px 28px rgba(60, 60, 60, 0.08);
+      overflow: hidden;
+    }
+    .header {
+      text-align: center;
+      margin-top: 32px;
+      margin-bottom: 0;
+    }
+    .header img {
+      height: 34px;
+    }
+    .title {
+      color: #222;
+      font-size: 15px;
+      margin-top: 8px;
+      font-weight: 500;
+    }
+    .receipt-content {
+      background: #c8f6ff;
+      text-align: center;
+      padding: 28px 10px 22px 10px;
+      border-radius: 16px 16px 0 0;
+    }
+    .receipt-content .success {
+      font-size: 23px;
+      color: #222;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .big-amount {
+      font-size: 36px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      color: #222;
+      margin-bottom: 7px;
+    }
+    .tick-img {
+      width: 28px;
+      height: 28px;
+      vertical-align: middle;
+      margin-left: 10px;
+    }
+    .amount-subtext {
+      color: #5b5b5b;
+      font-size: 15px;
+    }
+    .details-section {
+      background: #fff;
+      padding: 22px 20px;
+      text-align: left;
+    }
+    .details-row {
+      display: flex;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .details-label {
+      font-size: 17px;
+      font-weight: 700;
+      color: #181818;
+      width: 80px;
+    }
+    .details-value {
+      font-size: 16px;
+      color: #232323;
+      flex: 1;
+      font-weight: 500;
+    }
+    .bank-icon {
+      width: 28px;
+      height: 28px;
+      object-fit: contain;
+      border-radius: 50%;
+      margin-left: 8px;
+    }
+    .details-secondary {
+      margin-left: 80px;
+      font-size: 15px;
+      color: #616161;
+      margin-bottom: 0px;
+    }
+    .section-divider {
+      border-bottom: 1px dashed #bbbbbb;
+      margin: 14px 0;
+    }
+    .ref-section {
+      font-size: 15px;
+      color: #555;
+      margin: 14px 0 3px 0;
+    }
+    .date-section {
+      font-size: 14px;
+      color: #888;
+      margin-bottom: 6px;
+    }
+    .footer {
+      text-align: center;
+      padding: 15px 0 10px 0;
+      color: #1178f5;
+      font-size: 16px;
+      font-weight: 600;
+    }
+    .shield {
+      display: inline-block;
+      color: #19bbe3;
+      margin-right: 7px;
+      vertical-align: middle;
+    }
+    .upi-icon {
+      width: 90px;
+      margin-top: 18px;
+      margin-bottom: 3px;
+    }
+    .powered {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 4px;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+  <div class="main-container">
+    <div class="header">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/42/Paytm_logo.png" alt="Paytm Logo" />
+      <div class="title">PAYMENT RECEIPT</div>
+    </div>
+    <div class="receipt-content">
+      <div class="success">Payment Successful</div>
+      <div class="big-amount">
+        ₹599
+        <img src="https://cdn-icons-png.flaticon.com/128/2143/2143150.png" alt="Tick" class="tick-img" />
+      </div>
+      <div class="amount-subtext">Rupees Five Hundred Ninety Nine Only</div>
+    </div>
+    <div class="details-section">
+      <div class="details-row">
+        <div class="details-label">To:</div>
+        <div class="details-value">Pintu Meena</div>
+        <img class="bank-icon" src="https://brandeps.com/logo-download/Y/Yes-Bank-logo-01.png" alt="Yes Bank Logo" />
+      </div>
+      <div class="section-divider"></div>
+      <div class="details-row">
+        <div class="details-label">From:</div>
+        <div class="details-value">kkk</div>
+        <img class="bank-icon" src="https://www.logo.wine/a/logo/Paytm/Paytm-Bank-Logo.wine.svg" alt="Paytm Bank Logo" />
+      </div>
+      <div class="ref-section">Reference ID: 323532122991</div>
+      <div class="date-section">18 Sep, 09:20 AM</div>
+    </div>
+    <div class="footer">
+      <span class="shield">&#128737;</span>
+      100% SECURE PAYMENTS
+      <br />
+      <img class="upi-icon" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/UPI-Logo-vector.svg/1280px-UPI-Logo-vector.svg.png" alt="UPI Logo" />
+      <div class="powered">Powered by UPI</div>
+    </div>
+  </div>
+</body>
+</html>
